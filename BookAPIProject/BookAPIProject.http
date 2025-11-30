@@ -1,0 +1,6 @@
+@BookAPIProject_HostAddress = http://localhost:5008
+
+GET {{BookAPIProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
